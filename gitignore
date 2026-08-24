@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# ML / large datasets
+data/
+datasets/
+*.csv
+*.zip
+*.h5
+*.pkl
+*.joblib
+
+# Environment variables
+.env
